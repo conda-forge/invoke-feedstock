@@ -1,4 +1,4 @@
-{% set version = "3.0.3" %}
+{% set version = "3.0.4" %}
 
 package:
   name: invoke
@@ -6,8 +6,8 @@ package:
 
 source:
   fn: invoke-{{ version }}.tar.gz
-  url: https://pypi.org/packages/source/i/invoke/invoke-{{ version }}.tar.gz
-  sha256: 437b6a622223824380bfb4e64f612711a6b648c795f565efc8625af66fb57f0c
+  url: https://files.pythonhosted.org/packages/source/i/invoke/invoke-{{ version }}.tar.gz
+  sha256: 069f7a26d84a1a269979158ed8af142bb57b2ac506e4c07ca9ee6b63bac40206
 
 build:
   number: 0
